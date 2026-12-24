@@ -1,0 +1,11 @@
+# OnePlus 13 (PJZ110) 6.6.89 memcomp + lz4 config fragment
+# Apply on top of gki_defconfig (+ SYSTEM_TRUSTED_KEYS pointing to extracted stock public key)
+CONFIG_LOCALVERSION="-android15-8-o-g5a5534458764-4k"
+# CONFIG_LOCALVERSION_AUTO is not set
+CONFIG_MEMCOMP=y
+CONFIG_MEMCOMP_DEFAULT_COMPRESSOR="lz4"
+CONFIG_CRYPTO_LZ4=y
+CONFIG_CRYPTO_ZSTD=y
+# CONFIG_ZSWAP is not set
+CONFIG_ZRAM=m
+CONFIG_ZSMALLOC=m
